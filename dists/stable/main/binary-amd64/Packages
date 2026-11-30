@@ -1,0 +1,54 @@
+Package: soundfolk
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: sound
+Maintainer: github
+Installed-Size: 30392
+Depends: libasound2, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/s/soundfolk/Soundfolk_0.3.0_amd64.deb
+Size: 12551076
+MD5sum: bf3cac2bf4fbb7171ebf9cf1763a9362
+SHA1: 10822f3f552f3323990d11b2a2326bafaf111c40
+SHA256: a26a2ab87a1c2f5f5f25e8d24fc3165ae4f906b9d5999c0720fa9ba6182bda8a
+SHA512: 35ec7dc6d39b5a12985c637d57c3e576db5b79ce8f37c29c7fe5a596329e68bdc78fb74f8b2f195d6dcefa0a1c30abbfca9ce177d60724326d1bf4f513f7f8a1
+Homepage: https://github.com/getsoundfolk/soundfolk
+Description: Discover and listen to web radios from around the world
+ Soundfolk is a desktop player for internet radio stations: browse and play web radios from around the world, see what is on air, and keep a history of the tracks you heard.
+
+Package: soundfolk
+Architecture: amd64
+Version: 0.3.1
+Priority: optional
+Section: sound
+Maintainer: github
+Installed-Size: 30497
+Depends: libasound2, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/s/soundfolk/Soundfolk_0.3.1_amd64.deb
+Size: 12581566
+MD5sum: 3c9c2c1816f7f0f8e3146cc73399ba88
+SHA1: d68127a77c5fcb87b3b82a98c23d4df28776fd85
+SHA256: f0a3a14044d83820e4cbc48c680c0e863bb29af1c1a3445722ad48d0aa3c4d4c
+SHA512: 6d95b0df0cf8171d26e41a3fac2a00a886a8ded7ce1e95c867e14bdcdb8f71d4ca6136810c6e638cfb89fad6b16303bab2fe8d41d31cc00ed9f1851077d6f65c
+Homepage: https://github.com/getsoundfolk/soundfolk
+Description: Discover and listen to web radios from around the world
+ Soundfolk is a desktop player for internet radio stations: browse and play web radios from around the world, see what is on air, and keep a history of the tracks you heard.
+
+Package: soundfolk
+Architecture: amd64
+Version: 0.3.2
+Priority: optional
+Section: sound
+Maintainer: github
+Installed-Size: 30517
+Depends: libasound2, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/s/soundfolk/Soundfolk_0.3.2_amd64.deb
+Size: 12592934
+MD5sum: a1b40a73ee300da2d44f715d0c7b0ed3
+SHA1: bf39e39c42b0d2760781fb7489009c8b42f95b65
+SHA256: e8a29c16964e0910b209c0d09677fdb9cfa57562b728be223b553f110c074d2d
+SHA512: ad17f29d0bf5f8f494cf6ab1675bb5b6eb7be7004f18f6eb8e46f121b2729d9356cb03410231d35bb9a844da0f75bf68ed784feca593e69527e38a6b5a65ade3
+Homepage: https://github.com/getsoundfolk/soundfolk
+Description: Discover and listen to web radios from around the world
+ Soundfolk is a desktop player for internet radio stations: browse and play web radios from around the world, see what is on air, and keep a history of the tracks you heard.
+

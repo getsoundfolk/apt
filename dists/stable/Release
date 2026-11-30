@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 30 Nov 2026 14:08:49 +0000
+Description: Soundfolk, a desktop player for web radios
+Label: Soundfolk
+Origin: Soundfolk
+Suite: stable
+MD5Sum:
+ 2e45c1276cc009407093eff282f30f2a             2631 main/binary-amd64/Packages
+ e5670515e8a70025dd2f198846400e64              974 main/binary-amd64/Packages.gz
+SHA1:
+ c23c76d9235aa13c155151d4d5e8f95c7520bad9             2631 main/binary-amd64/Packages
+ 1ededd0d22197d5d14e85c14a49dcd17b5860e92              974 main/binary-amd64/Packages.gz
+SHA256:
+ c293139f9b8e8bed59af52b4e2c053b5e165cea4cbcae92a5b8db6d3bbb8b9a9             2631 main/binary-amd64/Packages
+ 88b9e488ecf35109fb0e26fe24f297c42314372175d805c3bbc013b49e549780              974 main/binary-amd64/Packages.gz
+SHA512:
+ 0d188439c3b3f7aac8e335e08dfe91558fa13c86b1e71dd9e9b158a16335e08c860fa60b505edf0542464ed0396534c629e2e7b7c8e179976077afe3db4303c3             2631 main/binary-amd64/Packages
+ 86c42d0b8ffbb0fbade7dd23cc90fc6d36b9d54abd590662343f07391d7f83f51f55877286738d4300b88f680f5981abe4f1d7978794001e544f211076e1956a              974 main/binary-amd64/Packages.gz
